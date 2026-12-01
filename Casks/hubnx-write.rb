@@ -1,9 +1,9 @@
 cask "hubnx-write" do
-  version "0.2.0"
-  sha256 "f70d88b66cf63729f5118c1ae84428e17ef6ab810b2050e45a529de7ef47b123"
+  version "0.2.1"
+  sha256 "a754068461bb8a29863259756013188cd1c2f14d9450259e6ee44941a7cb11f3"
 
-  url "https://media.hubnx.com/desktop/#{version}/Write-#{version}.dmg"
-  name "Write by Hub Nexus"
+  url "https://media.hubnx.com/desktop/#{version}/hubnx-Write-#{version}.dmg"
+  name "hubnx Write"
   desc "Free Markdown editor for the desktop that publishes to Hub Nexus"
   homepage "https://www.hubnx.com/apps"
 
@@ -17,7 +17,7 @@ cask "hubnx-write" do
   auto_updates true
   depends_on :macos
 
-  app "Write.app"
+  app "hubnx Write.app"
 
   zap trash: [
     "~/Library/Application Support/com.hubnx.write",
