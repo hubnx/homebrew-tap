@@ -1,4 +1,4 @@
-cask "write" do
+cask "hubnx-write" do
   version "0.2.0"
   sha256 "f70d88b66cf63729f5118c1ae84428e17ef6ab810b2050e45a529de7ef47b123"
 
