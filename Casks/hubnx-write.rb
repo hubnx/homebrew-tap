@@ -1,6 +1,6 @@
 cask "hubnx-write" do
-  version "0.2.1"
-  sha256 "a754068461bb8a29863259756013188cd1c2f14d9450259e6ee44941a7cb11f3"
+  version "0.2.2"
+  sha256 "97912928f5f87eb377bb054429c9ec8b7cc51c6981521c6a6f2722e8b53dca2a"
 
   url "https://media.hubnx.com/desktop/#{version}/hubnx-Write-#{version}.dmg"
   name "hubnx Write"
