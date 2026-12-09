@@ -1,6 +1,6 @@
 cask "hubnx-music" do
-  version "0.1.50"
-  sha256 "db39fead8006b3e0ade82e3fe49d4906f920d5b0aaf9af929445b69660b94e75"
+  version "0.1.51"
+  sha256 "b39542cbd87a3e1eaa6969df16c276c70e6494d462249c39908462d80a8affee"
 
   url "https://music.hubnx.com/download/hubnx-Music-#{version}-arm64.dmg"
   name "hubnx Music"
